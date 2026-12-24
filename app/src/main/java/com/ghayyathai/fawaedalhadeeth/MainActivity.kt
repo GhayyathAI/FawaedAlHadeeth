@@ -8,6 +8,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -44,9 +45,71 @@ private val Ink = Color(0xFF382820)
 data class Vocabulary(val word: String, val meaning: String)
 data class Benefit(val text: String, val evidence: String)
 
+data class Book(val id: Int, val name: String)
+
+private val bookCatalog = listOf(
+    Book(1, "كتاب الإيمان"),
+    Book(2, "كتاب الطهارة"),
+    Book(3, "كتاب الحيض"),
+    Book(4, "كتاب الصلاة"),
+    Book(5, "كتاب المساجد ومواضع الصلاة"),
+    Book(6, "كتاب صلاة المسافرين وقصرها"),
+    Book(7, "كتاب الجمعة"),
+    Book(8, "كتاب صلاة العيدين"),
+    Book(9, "كتاب الاستسقاء"),
+    Book(10, "كتاب الكسوف"),
+    Book(11, "كتاب الجنائز"),
+    Book(12, "كتاب الزكاة"),
+    Book(13, "كتاب الصيام"),
+    Book(14, "كتاب الاعتكاف"),
+    Book(15, "كتاب الحج"),
+    Book(16, "كتاب النكاح"),
+    Book(17, "كتاب الرضاع"),
+    Book(18, "كتاب الطلاق"),
+    Book(19, "كتاب اللعان"),
+    Book(20, "كتاب العتق"),
+    Book(21, "كتاب البيوع"),
+    Book(22, "كتاب المساقاة"),
+    Book(23, "كتاب الفرائض"),
+    Book(24, "كتاب الهبات"),
+    Book(25, "كتاب الوصية"),
+    Book(26, "كتاب النذر"),
+    Book(27, "كتاب الأيمان"),
+    Book(28, "كتاب القسامة والمحاربين والقصاص والديات"),
+    Book(29, "كتاب الحدود"),
+    Book(30, "كتاب الأقضية"),
+    Book(31, "كتاب اللقطة"),
+    Book(32, "كتاب الجهاد والسير"),
+    Book(33, "كتاب الإمارة"),
+    Book(34, "كتاب الصيد والذبائح وما يؤكل"),
+    Book(35, "كتاب الأضاحي"),
+    Book(36, "كتاب الأشربة"),
+    Book(37, "كتاب اللباس والزينة"),
+    Book(38, "كتاب الآداب"),
+    Book(39, "كتاب السلام"),
+    Book(40, "كتاب الألفاظ من الأدب وغيرها"),
+    Book(41, "كتاب الشعر"),
+    Book(42, "كتاب الرؤيا"),
+    Book(43, "كتاب الفضائل"),
+    Book(44, "كتاب فضائل الصحابة"),
+    Book(45, "كتاب البر والصلة والآداب"),
+    Book(46, "كتاب القدر"),
+    Book(47, "كتاب العلم"),
+    Book(48, "كتاب الذكر والدعاء والتوبة والاستغفار"),
+    Book(49, "كتاب الرقاق"),
+    Book(50, "كتاب التوبة"),
+    Book(51, "كتاب صفات المنافقين وأحكامهم"),
+    Book(52, "كتاب صفة القيامة والجنة والنار"),
+    Book(53, "كتاب الجنة وصفة نعيمها وأهلها"),
+    Book(54, "كتاب الفتن وأشراط الساعة"),
+    Book(55, "كتاب الزهد والرقائق"),
+    Book(56, "كتاب التفسير")
+)
+
 data class Hadith(
     val id: Int,
     val book: String,
+    val bookId: Int?,
     val reference: String,
     val narrator: String,
     val title: String,
@@ -79,6 +142,9 @@ private fun loadHadiths(context: Context): List<Hadith> {
                     Hadith(
                         id = item.optInt("id"),
                         book = item.optString("book"),
+                        bookId = item.optJSONObject("sourceReference")
+                            ?.takeIf { it.has("book") }
+                            ?.optInt("book"),
                         reference = item.optString("reference"),
                         narrator = item.optString("narrator"),
                         title = item.optString("title"),
@@ -142,6 +208,7 @@ class MainActivity : ComponentActivity() {
                 var selected by remember { mutableStateOf<Hadith?>(null) }
                 var search by remember { mutableStateOf("") }
                 var favoritesOnly by remember { mutableStateOf(false) }
+                var selectedBookId by remember { mutableStateOf<Int?>(null) }
                 var favorites by remember {
                     mutableStateOf(
                         prefs.getStringSet("favorites", emptySet())
@@ -159,6 +226,10 @@ class MainActivity : ComponentActivity() {
                 if (selected == null) {
                     HomeScreen(
                         hadiths = hadiths,
+                        books = bookCatalog,
+                        selectedBookId = selectedBookId,
+                        onSelectBook = { selectedBookId = it },
+                        onClearBook = { selectedBookId = null },
                         search = search,
                         onSearch = { search = it },
                         favorites = favorites,
@@ -198,6 +269,10 @@ class MainActivity : ComponentActivity() {
 @Composable
 private fun HomeScreen(
     hadiths: List<Hadith>,
+    books: List<Book>,
+    selectedBookId: Int?,
+    onSelectBook: (Int) -> Unit,
+    onClearBook: () -> Unit,
     search: String,
     onSearch: (String) -> Unit,
     favorites: Set<String>,
@@ -207,6 +282,7 @@ private fun HomeScreen(
     onContact: () -> Unit
 ) {
     val filtered = hadiths.filter {
+        (selectedBookId == null || it.bookId == selectedBookId) &&
         (!favoritesOnly || favorites.contains(it.id.toString())) &&
         (search.isBlank() ||
             it.title.contains(search, true) ||
@@ -250,13 +326,69 @@ private fun HomeScreen(
             )
         )
 
+        Text(
+            "تصفح كتب صحيح مسلم",
+            Modifier.padding(start = 18.dp, end = 18.dp, top = 2.dp, bottom = 8.dp),
+            color = DarkTerracotta, fontSize = 16.sp, fontWeight = FontWeight.Bold
+        )
+
         Row(
-            Modifier.fillMaxWidth().padding(horizontal = 18.dp),
+            Modifier.fillMaxWidth()
+                .horizontalScroll(rememberScrollState())
+                .padding(horizontal = 14.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            books.forEach { book ->
+                val count = hadiths.count { it.bookId == book.id }
+                val isSelected = selectedBookId == book.id
+                Card(
+                    modifier = Modifier.width(142.dp)
+                        .clickable { onSelectBook(book.id) },
+                    shape = RoundedCornerShape(14.dp),
+                    colors = CardDefaults.cardColors(
+                        containerColor = if (isSelected) DarkTerracotta else Color.White
+                    ),
+                    elevation = CardDefaults.cardElevation(1.dp)
+                ) {
+                    Column(Modifier.padding(horizontal = 12.dp, vertical = 10.dp)) {
+                        Text(
+                            book.name,
+                            color = if (isSelected) Color.White else DarkTerracotta,
+                            fontSize = 12.sp,
+                            fontWeight = FontWeight.Bold,
+                            lineHeight = 18.sp,
+                            maxLines = 2,
+                            minLines = 2
+                        )
+                        Spacer(Modifier.height(5.dp))
+                        Text(
+                            "$count حديث",
+                            color = if (isSelected) Sand else Copper,
+                            fontSize = 11.sp
+                        )
+                    }
+                }
+            }
+        }
+
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 18.dp, vertical = 6.dp),
             horizontalArrangement = Arrangement.SpaceBetween,
             verticalAlignment = Alignment.CenterVertically
         ) {
-            Text("أحاديث الموسوعة", color = DarkTerracotta,
-                fontSize = 19.sp, fontWeight = FontWeight.Bold)
+            Text(
+                books.firstOrNull { it.id == selectedBookId }?.name ?: "أحاديث الموسوعة",
+                modifier = Modifier.weight(1f),
+                color = DarkTerracotta,
+                fontSize = 17.sp,
+                fontWeight = FontWeight.Bold,
+                maxLines = 1
+            )
+            if (selectedBookId != null) {
+                TextButton(onClick = onClearBook) {
+                    Text("كل الكتب", color = Terracotta)
+                }
+            }
             TextButton(onClick = onToggleFavorites) {
                 Icon(Icons.Default.Bookmark, null, tint = Terracotta)
                 Spacer(Modifier.width(4.dp))
@@ -266,7 +398,7 @@ private fun HomeScreen(
         }
 
         Text(
-            "الأحاديث المدخلة: ${hadiths.size}",
+            "الأحاديث المعروضة: ${filtered.size} من ${hadiths.size}",
             Modifier.padding(horizontal = 20.dp, vertical = 4.dp),
             color = Copper, fontSize = 13.sp
         )
