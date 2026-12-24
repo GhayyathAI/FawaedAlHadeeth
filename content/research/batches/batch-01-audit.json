@@ -1,0 +1,22 @@
+{
+  "batch": 1,
+  "range": "1-200",
+  "total": 200,
+  "recordsWithAllNineFields": 0,
+  "recordsNeedingResearch": 200,
+  "recordsWithMissingOriginalText": 0,
+  "missingElementsCount": {
+    "scholarly_commentary": 200,
+    "book_and_reference": 199,
+    "narrator": 199,
+    "explanation": 199,
+    "vocabulary": 199,
+    "benefits_with_evidence": 199,
+    "lessons": 199,
+    "documentation_and_references": 199
+  },
+  "previousResearchRecordsFound": 5,
+  "approvedForPublication": 0,
+  "databaseModified": false,
+  "apkBuilt": false
+}
