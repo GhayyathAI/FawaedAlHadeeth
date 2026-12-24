@@ -110,6 +110,7 @@ data class Hadith(
     val id: Int,
     val book: String,
     val bookId: Int?,
+    val sourceHadithNumber: Int?,
     val reference: String,
     val narrator: String,
     val title: String,
@@ -145,6 +146,9 @@ private fun loadHadiths(context: Context): List<Hadith> {
                         bookId = item.optJSONObject("sourceReference")
                             ?.takeIf { it.has("book") }
                             ?.optInt("book"),
+                        sourceHadithNumber = item.optJSONObject("sourceReference")
+                            ?.takeIf { it.has("hadith") }
+                            ?.optInt("hadith"),
                         reference = item.optString("reference"),
                         narrator = item.optString("narrator"),
                         title = item.optString("title"),
@@ -427,7 +431,13 @@ private fun HomeScreen(
                         elevation = CardDefaults.cardElevation(2.dp)
                     ) {
                         Column(Modifier.padding(18.dp)) {
-                            Text(hadith.book, color = Copper, fontSize = 12.sp)
+                            Text(
+                                bookCatalog.firstOrNull { it.id == hadith.bookId }?.name
+                                    ?: hadith.book.takeUnless { it.contains("قيد التوثيق") }
+                                    ?: "صحيح مسلم",
+                                color = Copper,
+                                fontSize = 12.sp
+                            )
                             Spacer(Modifier.height(7.dp))
                             Text(hadith.title, color = DarkTerracotta,
                                 fontSize = 18.sp, fontWeight = FontWeight.Bold)
@@ -469,6 +479,33 @@ private fun HadithDetailScreen(
     onFavorite: () -> Unit,
     onShare: () -> Unit
 ) {
+    fun isRealContent(value: String): Boolean {
+        val v = value.trim()
+        return v.isNotEmpty() &&
+            !v.contains("قيد التوثيق") &&
+            !v.contains("قيد المراجعة") &&
+            !v.contains("للمراجعة") &&
+            !v.contains("لم يعتمد") &&
+            !v.contains("لم يُعتمد")
+    }
+
+    val displayBook = bookCatalog.firstOrNull { it.id == hadith.bookId }?.name
+        ?: hadith.book.takeIf { isRealContent(it) }
+
+    val displayTitle = if (isRealContent(hadith.title)) {
+        hadith.title
+    } else {
+        "حديث من صحيح مسلم"
+    }
+
+    val displaySummary = hadith.summary.takeIf { isRealContent(it) }
+
+    val hasExtraContent =
+        hadith.vocabulary.isNotEmpty() ||
+        hadith.benefits.isNotEmpty() ||
+        hadith.lessons.isNotEmpty() ||
+        hadith.scholars.isNotEmpty()
+
     Column(Modifier.fillMaxSize().background(Cream)) {
         Row(
             Modifier.fillMaxWidth().background(DarkTerracotta)
@@ -478,9 +515,13 @@ private fun HadithDetailScreen(
             IconButton(onClick = onBack) {
                 Icon(Icons.Default.ArrowBack, null, tint = Color.White)
             }
-            Text("تفاصيل الحديث", color = Color.White,
-                fontSize = 19.sp, fontWeight = FontWeight.Bold,
-                modifier = Modifier.weight(1f))
+            Text(
+                "تفاصيل الحديث",
+                color = Color.White,
+                fontSize = 19.sp,
+                fontWeight = FontWeight.Bold,
+                modifier = Modifier.weight(1f)
+            )
             IconButton(onClick = onFavorite) {
                 Icon(
                     if (isFavorite) Icons.Default.Favorite
@@ -499,50 +540,107 @@ private fun HadithDetailScreen(
                 .padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(13.dp)
         ) {
-            Text(hadith.title, color = DarkTerracotta,
-                fontSize = 23.sp, fontWeight = FontWeight.Bold,
-                lineHeight = 34.sp)
-            Text("${hadith.book} • ${hadith.reference}",
-                color = Copper, fontSize = 13.sp)
-            Text("الراوي: ${hadith.narrator}",
-                color = Ink, fontSize = 14.sp)
+            Text(
+                displayTitle,
+                color = DarkTerracotta,
+                fontSize = 23.sp,
+                fontWeight = FontWeight.Bold,
+                lineHeight = 34.sp
+            )
+
+            val sourceNumber = hadith.sourceHadithNumber
+            val metadata = buildList {
+                displayBook?.let { add(it) }
+                if (sourceNumber != null && sourceNumber > 0) {
+                    add("رقم الحديث في المصدر: $sourceNumber")
+                } else if (isRealContent(hadith.reference)) {
+                    add("المرجع: ${hadith.reference}")
+                }
+            }.joinToString(" • ")
+
+            if (metadata.isNotBlank()) {
+                Text(metadata, color = Copper, fontSize = 13.sp,
+                    lineHeight = 22.sp)
+            }
+
+            if (isRealContent(hadith.narrator)) {
+                Text(
+                    "الراوي: ${hadith.narrator}",
+                    color = Ink,
+                    fontSize = 14.sp
+                )
+            }
 
             DetailCard("نص الحديث") {
-                Text(hadith.text, color = Ink, fontSize = 18.sp,
-                    lineHeight = 36.sp, textAlign = TextAlign.Start)
+                Text(
+                    hadith.text,
+                    color = Ink,
+                    fontSize = 18.sp,
+                    lineHeight = 36.sp,
+                    textAlign = TextAlign.Start
+                )
             }
-            DetailCard("الشرح الإجمالي") {
-                Text(hadith.summary, color = Ink, fontSize = 16.sp,
-                    lineHeight = 29.sp)
+
+            if (displaySummary != null) {
+                DetailCard("الشرح الإجمالي") {
+                    Text(
+                        displaySummary,
+                        color = Ink,
+                        fontSize = 16.sp,
+                        lineHeight = 29.sp
+                    )
+                }
             }
+
             if (hadith.vocabulary.isNotEmpty()) {
                 DetailCard("شرح المفردات") {
                     hadith.vocabulary.forEach {
-                        Text("• ${it.word}: ${it.meaning}",
-                            color = Ink, fontSize = 15.sp, lineHeight = 27.sp)
+                        Text(
+                            "• ${it.word}: ${it.meaning}",
+                            color = Ink,
+                            fontSize = 15.sp,
+                            lineHeight = 27.sp
+                        )
                     }
                 }
             }
+
             if (hadith.benefits.isNotEmpty()) {
                 DetailCard("الفوائد العلمية") {
                     hadith.benefits.forEachIndexed { index, benefit ->
-                        Text("${index + 1}. ${benefit.text}",
-                            color = DarkTerracotta, fontWeight = FontWeight.Bold,
-                            fontSize = 15.sp, lineHeight = 26.sp)
-                        Text("وجه الاستنباط: ${benefit.evidence}",
-                            color = Ink, fontSize = 14.sp, lineHeight = 25.sp)
+                        Text(
+                            "${index + 1}. ${benefit.text}",
+                            color = DarkTerracotta,
+                            fontWeight = FontWeight.Bold,
+                            fontSize = 15.sp,
+                            lineHeight = 26.sp
+                        )
+                        if (isRealContent(benefit.evidence)) {
+                            Text(
+                                "وجه الاستنباط: ${benefit.evidence}",
+                                color = Ink,
+                                fontSize = 14.sp,
+                                lineHeight = 25.sp
+                            )
+                        }
                         Spacer(Modifier.height(7.dp))
                     }
                 }
             }
+
             if (hadith.lessons.isNotEmpty()) {
                 DetailCard("الدروس الإيمانية والتربوية") {
                     hadith.lessons.forEach {
-                        Text("• $it", color = Ink, fontSize = 15.sp,
-                            lineHeight = 27.sp)
+                        Text(
+                            "• $it",
+                            color = Ink,
+                            fontSize = 15.sp,
+                            lineHeight = 27.sp
+                        )
                     }
                 }
             }
+
             if (hadith.scholars.isNotEmpty()) {
                 DetailCard("أقوال العلماء") {
                     hadith.scholars.forEach {
@@ -551,15 +649,31 @@ private fun HadithDetailScreen(
                     }
                 }
             }
-            DetailCard("المراجع وحالة المراجعة") {
-                hadith.references.forEach {
-                    Text("• $it", color = Ink, fontSize = 14.sp,
-                        lineHeight = 25.sp)
+
+            if (hadith.references.any { isRealContent(it) }) {
+                DetailCard("المصادر والمراجع") {
+                    hadith.references.filter { isRealContent(it) }.forEach {
+                        Text(
+                            "• $it",
+                            color = Ink,
+                            fontSize = 14.sp,
+                            lineHeight = 25.sp
+                        )
+                    }
                 }
-                Spacer(Modifier.height(8.dp))
-                Text(hadith.reviewStatus, color = Copper,
-                    fontSize = 12.sp, lineHeight = 21.sp)
             }
+
+            if (!hasExtraContent && displaySummary == null) {
+                DetailCard("المحتوى العلمي") {
+                    Text(
+                        "النص الحديثي متاح للقراءة، أما الشرح والفوائد والمفردات فتحتاج إلى استكمال المراجعة العلمية.",
+                        color = Copper,
+                        fontSize = 14.sp,
+                        lineHeight = 26.sp
+                    )
+                }
+            }
+
             Spacer(Modifier.height(20.dp))
         }
     }
