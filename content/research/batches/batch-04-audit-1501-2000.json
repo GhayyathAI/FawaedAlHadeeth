@@ -1,0 +1,37 @@
+{
+  "batch": "batch-04",
+  "range": "1501-2000",
+  "total": 500,
+  "elementCounts": {
+    "book_and_reference": {
+      "needs_review": 500
+    },
+    "original_text": {
+      "present_unverified": 500
+    },
+    "narrator": {
+      "needs_review": 500
+    },
+    "explanation": {
+      "needs_review": 500
+    },
+    "vocabulary": {
+      "missing": 500
+    },
+    "benefits_with_evidence": {
+      "missing": 500
+    },
+    "lessons": {
+      "missing": 500
+    },
+    "scholarly_commentary": {
+      "missing": 500
+    },
+    "documentation_and_references": {
+      "missing": 500
+    }
+  },
+  "approvedForPublication": 0,
+  "databaseModified": false,
+  "apkBuilt": false
+}
