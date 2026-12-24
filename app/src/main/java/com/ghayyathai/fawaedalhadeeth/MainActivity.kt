@@ -1,21 +1,30 @@
 package com.ghayyathai.fawaedalhadeeth
 
+import android.content.Context
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Book
+import androidx.compose.material.icons.filled.ArrowBack
+import androidx.compose.material.icons.filled.Bookmark
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.FavoriteBorder
 import androidx.compose.material.icons.filled.MenuBook
 import androidx.compose.material.icons.filled.Message
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Share
 import androidx.compose.material3.*
-import androidx.compose.runtime.Composable
+import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -23,6 +32,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import org.json.JSONObject
 
 private val Terracotta = Color(0xFFA95235)
 private val DarkTerracotta = Color(0xFF713B2B)
@@ -31,9 +41,92 @@ private val Sand = Color(0xFFE8C7A6)
 private val Cream = Color(0xFFFFF8E7)
 private val Ink = Color(0xFF382820)
 
+data class Vocabulary(val word: String, val meaning: String)
+data class Benefit(val text: String, val evidence: String)
+
+data class Hadith(
+    val id: Int,
+    val book: String,
+    val reference: String,
+    val narrator: String,
+    val title: String,
+    val text: String,
+    val summary: String,
+    val vocabulary: List<Vocabulary>,
+    val benefits: List<Benefit>,
+    val lessons: List<String>,
+    val scholars: List<String>,
+    val references: List<String>,
+    val reviewStatus: String
+)
+
+private fun loadHadiths(context: Context): List<Hadith> {
+    return try {
+        val raw = context.assets.open("hadiths.json")
+            .bufferedReader(Charsets.UTF_8).use { it.readText() }
+        val root = JSONObject(raw)
+        val array = root.getJSONArray("hadiths")
+        buildList {
+            for (i in 0 until array.length()) {
+                val item = array.getJSONObject(i)
+                val vocabulary = item.optJSONArray("vocabulary")
+                val benefits = item.optJSONArray("benefits")
+                val lessons = item.optJSONArray("lessons")
+                val scholars = item.optJSONArray("scholars")
+                val references = item.optJSONArray("references")
+
+                add(
+                    Hadith(
+                        id = item.optInt("id"),
+                        book = item.optString("book"),
+                        reference = item.optString("reference"),
+                        narrator = item.optString("narrator"),
+                        title = item.optString("title"),
+                        text = item.optString("text"),
+                        summary = item.optString("summary"),
+                        vocabulary = buildList {
+                            for (j in 0 until (vocabulary?.length() ?: 0)) {
+                                val v = vocabulary!!.getJSONObject(j)
+                                add(Vocabulary(v.optString("word"), v.optString("meaning")))
+                            }
+                        },
+                        benefits = buildList {
+                            for (j in 0 until (benefits?.length() ?: 0)) {
+                                val b = benefits!!.getJSONObject(j)
+                                add(Benefit(b.optString("text"), b.optString("evidence")))
+                            }
+                        },
+                        lessons = buildList {
+                            for (j in 0 until (lessons?.length() ?: 0)) {
+                                add(lessons!!.optString(j))
+                            }
+                        },
+                        scholars = buildList {
+                            for (j in 0 until (scholars?.length() ?: 0)) {
+                                add(scholars!!.optString(j))
+                            }
+                        },
+                        references = buildList {
+                            for (j in 0 until (references?.length() ?: 0)) {
+                                add(references!!.optString(j))
+                            }
+                        },
+                        reviewStatus = item.optString("reviewStatus")
+                    )
+                )
+            }
+        }
+    } catch (e: Exception) {
+        emptyList()
+    }
+}
+
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        val hadiths = loadHadiths(this)
+        val prefs = getSharedPreferences("fawaed_preferences", Context.MODE_PRIVATE)
+
         setContent {
             MaterialTheme(
                 colorScheme = lightColorScheme(
@@ -46,151 +139,313 @@ class MainActivity : ComponentActivity() {
                     onSurface = Ink
                 )
             ) {
-                HomeScreen(
-                    onContact = {
-                        val intent = Intent(
-                            Intent.ACTION_VIEW,
-                            Uri.parse("https://wa.me/967778480055")
-                        )
-                        startActivity(intent)
-                    }
-                )
+                var selected by remember { mutableStateOf<Hadith?>(null) }
+                var search by remember { mutableStateOf("") }
+                var favoritesOnly by remember { mutableStateOf(false) }
+                var favorites by remember {
+                    mutableStateOf(
+                        prefs.getStringSet("favorites", emptySet())
+                            ?.toSet() ?: emptySet()
+                    )
+                }
+
+                fun toggleFavorite(id: Int) {
+                    val updated = favorites.toMutableSet()
+                    if (!updated.add(id.toString())) updated.remove(id.toString())
+                    favorites = updated
+                    prefs.edit().putStringSet("favorites", updated).apply()
+                }
+
+                if (selected == null) {
+                    HomeScreen(
+                        hadiths = hadiths,
+                        search = search,
+                        onSearch = { search = it },
+                        favorites = favorites,
+                        favoritesOnly = favoritesOnly,
+                        onToggleFavorites = { favoritesOnly = !favoritesOnly },
+                        onSelect = { selected = it },
+                        onContact = {
+                            startActivity(
+                                Intent(Intent.ACTION_VIEW,
+                                    Uri.parse("https://wa.me/967778480055"))
+                            )
+                        }
+                    )
+                } else {
+                    HadithDetailScreen(
+                        hadith = selected!!,
+                        isFavorite = favorites.contains(selected!!.id.toString()),
+                        onBack = { selected = null },
+                        onFavorite = { toggleFavorite(selected!!.id) },
+                        onShare = {
+                            val h = selected!!
+                            val shareText = "${h.title}\n\n${h.text}\n\n" +
+                                "${h.summary}\n\nالمصدر: صحيح مسلم، ${h.book}، ${h.reference}"
+                            val send = Intent(Intent.ACTION_SEND).apply {
+                                type = "text/plain"
+                                putExtra(Intent.EXTRA_TEXT, shareText)
+                            }
+                            startActivity(Intent.createChooser(send, "مشاركة الحديث"))
+                        }
+                    )
+                }
             }
         }
     }
 }
 
 @Composable
-fun HomeScreen(onContact: () -> Unit) {
+private fun HomeScreen(
+    hadiths: List<Hadith>,
+    search: String,
+    onSearch: (String) -> Unit,
+    favorites: Set<String>,
+    favoritesOnly: Boolean,
+    onToggleFavorites: () -> Unit,
+    onSelect: (Hadith) -> Unit,
+    onContact: () -> Unit
+) {
+    val filtered = hadiths.filter {
+        (!favoritesOnly || favorites.contains(it.id.toString())) &&
+        (search.isBlank() ||
+            it.title.contains(search, true) ||
+            it.text.contains(search, true) ||
+            it.book.contains(search, true) ||
+            it.narrator.contains(search, true))
+    }
+
     Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .background(Cream)
-            .verticalScroll(rememberScrollState())
-            .padding(20.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
+        Modifier.fillMaxSize().background(Cream)
     ) {
-        Spacer(Modifier.height(24.dp))
-
-        Surface(
-            color = DarkTerracotta,
-            shape = RoundedCornerShape(24.dp),
-            modifier = Modifier.size(82.dp)
+        Column(
+            Modifier.fillMaxWidth().background(DarkTerracotta)
+                .padding(horizontal = 20.dp, vertical = 22.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            Box(contentAlignment = Alignment.Center) {
-                Icon(
-                    Icons.Default.MenuBook,
-                    contentDescription = null,
-                    tint = Cream,
-                    modifier = Modifier.size(43.dp)
-                )
+            Icon(Icons.Default.MenuBook, null, tint = Sand,
+                modifier = Modifier.size(38.dp))
+            Spacer(Modifier.height(8.dp))
+            Text("فوائد الحديث من صحيح مسلم", color = Color.White,
+                fontSize = 23.sp, fontWeight = FontWeight.Bold,
+                textAlign = TextAlign.Center)
+            Text("FAWAED AL HADEETH", color = Sand,
+                fontSize = 12.sp, letterSpacing = 2.sp)
+            Spacer(Modifier.height(8.dp))
+            Text("موسوعة الحديث النبوي وشروحه وفوائده",
+                color = Color.White.copy(alpha = .9f), fontSize = 13.sp)
+        }
+
+        OutlinedTextField(
+            value = search,
+            onValueChange = onSearch,
+            modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 12.dp),
+            placeholder = { Text("ابحث في الأحاديث...") },
+            leadingIcon = { Icon(Icons.Default.Search, null) },
+            singleLine = true,
+            shape = RoundedCornerShape(16.dp),
+            colors = OutlinedTextFieldDefaults.colors(
+                focusedBorderColor = Terracotta,
+                unfocusedBorderColor = Sand
+            )
+        )
+
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 18.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Text("أحاديث الموسوعة", color = DarkTerracotta,
+                fontSize = 19.sp, fontWeight = FontWeight.Bold)
+            TextButton(onClick = onToggleFavorites) {
+                Icon(Icons.Default.Bookmark, null, tint = Terracotta)
+                Spacer(Modifier.width(4.dp))
+                Text(if (favoritesOnly) "عرض الكل" else "المفضلة",
+                    color = Terracotta)
             }
         }
 
-        Spacer(Modifier.height(18.dp))
-
         Text(
-            "فوائد الحديث من صحيح مسلم",
-            fontSize = 25.sp,
-            fontWeight = FontWeight.Bold,
-            color = DarkTerracotta,
-            textAlign = TextAlign.Center
+            "الأحاديث المدخلة: ${hadiths.size}",
+            Modifier.padding(horizontal = 20.dp, vertical = 4.dp),
+            color = Copper, fontSize = 13.sp
         )
 
-        Text(
-            "FAWAED AL HADEETH",
-            fontSize = 13.sp,
-            color = Copper,
-            letterSpacing = 2.sp
-        )
-
-        Spacer(Modifier.height(28.dp))
-
-        Card(
-            colors = CardDefaults.cardColors(containerColor = Color.White),
-            shape = RoundedCornerShape(22.dp),
-            elevation = CardDefaults.cardElevation(3.dp),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Column(Modifier.padding(22.dp)) {
+        if (filtered.isEmpty()) {
+            Box(Modifier.weight(1f).fillMaxWidth(),
+                contentAlignment = Alignment.Center) {
                 Text(
-                    "مرحبًا بك في موسوعة فوائد الحديث",
-                    color = DarkTerracotta,
-                    fontSize = 20.sp,
-                    fontWeight = FontWeight.Bold
-                )
-                Spacer(Modifier.height(12.dp))
-                Text(
-                    "مشروع علمي يهدف إلى عرض أحاديث صحيح مسلم، " +
-                    "وشروحها، وفوائدها العلمية والتربوية، " +
-                    "مع توثيق المصادر والمراجع.",
-                    color = Ink,
-                    fontSize = 16.sp,
-                    lineHeight = 28.sp
+                    if (hadiths.isEmpty()) "تعذر تحميل قاعدة الأحاديث."
+                    else "لا توجد نتائج مطابقة.",
+                    color = Ink, fontSize = 16.sp
                 )
             }
-        }
-
-        Spacer(Modifier.height(18.dp))
-
-        Card(
-            colors = CardDefaults.cardColors(containerColor = Sand.copy(alpha = 0.35f)),
-            shape = RoundedCornerShape(22.dp),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Column(
-                Modifier.padding(22.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
+        } else {
+            LazyColumn(
+                modifier = Modifier.weight(1f).fillMaxWidth(),
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Icon(
-                    Icons.Default.Book,
-                    contentDescription = null,
-                    tint = DarkTerracotta,
-                    modifier = Modifier.size(34.dp)
-                )
-                Spacer(Modifier.height(10.dp))
-                Text(
-                    "الموسوعة قيد الإعداد",
-                    fontWeight = FontWeight.Bold,
-                    color = DarkTerracotta,
-                    fontSize = 19.sp
-                )
-                Text(
-                    "سيتم إضافة الأحاديث وشروحها بعد مراجعتها وتوثيقها علميًا.",
-                    textAlign = TextAlign.Center,
-                    color = Ink,
-                    lineHeight = 25.sp
-                )
+                items(filtered, key = { it.id }) { hadith ->
+                    Card(
+                        modifier = Modifier.fillMaxWidth()
+                            .clickable { onSelect(hadith) },
+                        shape = RoundedCornerShape(20.dp),
+                        colors = CardDefaults.cardColors(containerColor = Color.White),
+                        elevation = CardDefaults.cardElevation(2.dp)
+                    ) {
+                        Column(Modifier.padding(18.dp)) {
+                            Text(hadith.book, color = Copper, fontSize = 12.sp)
+                            Spacer(Modifier.height(7.dp))
+                            Text(hadith.title, color = DarkTerracotta,
+                                fontSize = 18.sp, fontWeight = FontWeight.Bold)
+                            Spacer(Modifier.height(8.dp))
+                            Text(hadith.summary, color = Ink,
+                                fontSize = 14.sp, lineHeight = 24.sp)
+                            Spacer(Modifier.height(10.dp))
+                            Row(
+                                Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.SpaceBetween
+                            ) {
+                                Text("الراوي: ${hadith.narrator}",
+                                    color = Copper, fontSize = 11.sp)
+                                Text("اقرأ التفاصيل ←", color = Terracotta,
+                                    fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                            }
+                        }
+                    }
+                }
             }
         }
 
-        Spacer(Modifier.height(24.dp))
-
-        Button(
+        TextButton(
             onClick = onContact,
-            colors = ButtonDefaults.buttonColors(containerColor = Terracotta),
-            shape = RoundedCornerShape(14.dp),
-            modifier = Modifier.fillMaxWidth().height(54.dp)
+            modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp)
         ) {
-            Icon(Icons.Default.Message, contentDescription = null)
-            Spacer(Modifier.width(9.dp))
-            Text("التواصل مع المطور عبر واتساب", fontSize = 15.sp)
+            Icon(Icons.Default.Message, null, tint = Terracotta)
+            Spacer(Modifier.width(7.dp))
+            Text("التواصل مع المطور", color = Terracotta)
+        }
+    }
+}
+
+@Composable
+private fun HadithDetailScreen(
+    hadith: Hadith,
+    isFavorite: Boolean,
+    onBack: () -> Unit,
+    onFavorite: () -> Unit,
+    onShare: () -> Unit
+) {
+    Column(Modifier.fillMaxSize().background(Cream)) {
+        Row(
+            Modifier.fillMaxWidth().background(DarkTerracotta)
+                .padding(horizontal = 8.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            IconButton(onClick = onBack) {
+                Icon(Icons.Default.ArrowBack, null, tint = Color.White)
+            }
+            Text("تفاصيل الحديث", color = Color.White,
+                fontSize = 19.sp, fontWeight = FontWeight.Bold,
+                modifier = Modifier.weight(1f))
+            IconButton(onClick = onFavorite) {
+                Icon(
+                    if (isFavorite) Icons.Default.Favorite
+                    else Icons.Default.FavoriteBorder,
+                    contentDescription = "المفضلة",
+                    tint = if (isFavorite) Sand else Color.White
+                )
+            }
+            IconButton(onClick = onShare) {
+                Icon(Icons.Default.Share, null, tint = Color.White)
+            }
         }
 
-        Spacer(Modifier.height(24.dp))
+        Column(
+            Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+                .padding(16.dp),
+            verticalArrangement = Arrangement.spacedBy(13.dp)
+        ) {
+            Text(hadith.title, color = DarkTerracotta,
+                fontSize = 23.sp, fontWeight = FontWeight.Bold,
+                lineHeight = 34.sp)
+            Text("${hadith.book} • ${hadith.reference}",
+                color = Copper, fontSize = 13.sp)
+            Text("الراوي: ${hadith.narrator}",
+                color = Ink, fontSize = 14.sp)
 
-        Text(
-            "تطوير وبرمجة",
-            color = Copper,
-            fontSize = 13.sp
-        )
-        Text(
-            "محمد عبد الرحمن غياث",
-            color = DarkTerracotta,
-            fontWeight = FontWeight.Bold,
-            fontSize = 17.sp
-        )
+            DetailCard("نص الحديث") {
+                Text(hadith.text, color = Ink, fontSize = 18.sp,
+                    lineHeight = 36.sp, textAlign = TextAlign.Start)
+            }
+            DetailCard("الشرح الإجمالي") {
+                Text(hadith.summary, color = Ink, fontSize = 16.sp,
+                    lineHeight = 29.sp)
+            }
+            if (hadith.vocabulary.isNotEmpty()) {
+                DetailCard("شرح المفردات") {
+                    hadith.vocabulary.forEach {
+                        Text("• ${it.word}: ${it.meaning}",
+                            color = Ink, fontSize = 15.sp, lineHeight = 27.sp)
+                    }
+                }
+            }
+            if (hadith.benefits.isNotEmpty()) {
+                DetailCard("الفوائد العلمية") {
+                    hadith.benefits.forEachIndexed { index, benefit ->
+                        Text("${index + 1}. ${benefit.text}",
+                            color = DarkTerracotta, fontWeight = FontWeight.Bold,
+                            fontSize = 15.sp, lineHeight = 26.sp)
+                        Text("وجه الاستنباط: ${benefit.evidence}",
+                            color = Ink, fontSize = 14.sp, lineHeight = 25.sp)
+                        Spacer(Modifier.height(7.dp))
+                    }
+                }
+            }
+            if (hadith.lessons.isNotEmpty()) {
+                DetailCard("الدروس الإيمانية والتربوية") {
+                    hadith.lessons.forEach {
+                        Text("• $it", color = Ink, fontSize = 15.sp,
+                            lineHeight = 27.sp)
+                    }
+                }
+            }
+            if (hadith.scholars.isNotEmpty()) {
+                DetailCard("أقوال العلماء") {
+                    hadith.scholars.forEach {
+                        Text(it, color = Ink, fontSize = 15.sp,
+                            lineHeight = 27.sp)
+                    }
+                }
+            }
+            DetailCard("المراجع وحالة المراجعة") {
+                hadith.references.forEach {
+                    Text("• $it", color = Ink, fontSize = 14.sp,
+                        lineHeight = 25.sp)
+                }
+                Spacer(Modifier.height(8.dp))
+                Text(hadith.reviewStatus, color = Copper,
+                    fontSize = 12.sp, lineHeight = 21.sp)
+            }
+            Spacer(Modifier.height(20.dp))
+        }
+    }
+}
 
-        Spacer(Modifier.height(20.dp))
+@Composable
+private fun DetailCard(title: String, content: @Composable ColumnScope.() -> Unit) {
+    Card(
+        modifier = Modifier.fillMaxWidth(),
+        shape = RoundedCornerShape(18.dp),
+        colors = CardDefaults.cardColors(containerColor = Color.White),
+        elevation = CardDefaults.cardElevation(1.dp)
+    ) {
+        Column(Modifier.padding(17.dp)) {
+            Text(title, color = DarkTerracotta,
+                fontSize = 18.sp, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(11.dp))
+            content()
+        }
     }
 }
