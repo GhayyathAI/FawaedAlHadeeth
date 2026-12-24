@@ -1,0 +1,25 @@
+{
+  "batch": 1,
+  "scope": "10-25",
+  "status": "preliminary_matching",
+  "approvedForPublication": false,
+  "records": [
+    {"id":10,"reference":"17","narrator":"عبد الله بن عباس","status":"مطابقة أولية"},
+    {"id":11,"reference":"18","narrator":"راوي وفد عبد القيس غير معين في النص","status":"يحتاج مراجعة"},
+    {"id":12,"reference":"19","narrator":"معاذ بن جبل","status":"مطابقة أولية"},
+    {"id":13,"reference":"20","narrator":"أبو هريرة","status":"مطابقة أولية"},
+    {"id":14,"reference":"21","narrator":"جابر بن عبد الله وأبو هريرة","status":"روايتان في السياق"},
+    {"id":15,"reference":"22","narrator":"عبد الله بن عمر","status":"مطابقة أولية"},
+    {"id":16,"reference":"23","narrator":"والد أبي مالك الأشجعي","status":"يحتاج استكمال الاسم"},
+    {"id":17,"reference":"24","narrator":"المسيّب بن حزن","status":"مطابقة أولية"},
+    {"id":18,"reference":"25","narrator":"أبو هريرة","status":"مطابقة أولية"},
+    {"id":19,"reference":"26","narrator":"عثمان بن عفان","status":"مطابقة أولية"},
+    {"id":20,"reference":"27","narrator":"أبو هريرة أو أبو سعيد","status":"شك في تعيين الصحابي"},
+    {"id":21,"reference":"28","narrator":"عبادة بن الصامت","status":"مطابقة أولية"},
+    {"id":22,"reference":"29","narrator":"عبادة بن الصامت","status":"مطابقة أولية"},
+    {"id":23,"reference":"30","narrator":"معاذ بن جبل","status":"مطابقة أولية"},
+    {"id":24,"reference":"31","narrator":"أبو هريرة","status":"مطابقة أولية"},
+    {"id":25,"reference":"32","narrator":"أنس بن مالك","status":"مطابقة أولية"}
+  ],
+  "uncompletedElements": "تبقى العناصر التي لم يكتمل بحثها قيد التحقق، ولا تُعد معتمدة بمجرد هذه المطابقة."
+}
