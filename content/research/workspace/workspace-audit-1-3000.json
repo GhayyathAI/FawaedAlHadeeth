@@ -1,0 +1,43 @@
+{
+  "totalRecords": 3000,
+  "packetsCreated": 15,
+  "elementCounts": {
+    "book_and_reference": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "original_text": {
+      "present_unverified": 3000
+    },
+    "narrator": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "general_explanation": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "vocabulary": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "benefits_with_evidence": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "lessons": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "scholarly_commentary": {
+      "missing": 3000
+    },
+    "documentation_and_takhrij": {
+      "present_unverified": 1,
+      "missing": 2999
+    }
+  },
+  "approvedForPublication": 0,
+  "databaseModified": false,
+  "apkBuilt": false
+}

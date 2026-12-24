@@ -1,0 +1,63 @@
+{
+  "project": "FAWAED AL HADEETH",
+  "targetCount": 3000,
+  "packetCount": 15,
+  "packetSize": 200,
+  "packets": [
+    "packet-01-ids-1-200.json",
+    "packet-02-ids-201-400.json",
+    "packet-03-ids-401-600.json",
+    "packet-04-ids-601-800.json",
+    "packet-05-ids-801-1000.json",
+    "packet-06-ids-1001-1200.json",
+    "packet-07-ids-1201-1400.json",
+    "packet-08-ids-1401-1600.json",
+    "packet-09-ids-1601-1800.json",
+    "packet-10-ids-1801-2000.json",
+    "packet-11-ids-2001-2200.json",
+    "packet-12-ids-2201-2400.json",
+    "packet-13-ids-2401-2600.json",
+    "packet-14-ids-2601-2800.json",
+    "packet-15-ids-2801-3000.json"
+  ],
+  "elementCounts": {
+    "book_and_reference": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "original_text": {
+      "present_unverified": 3000
+    },
+    "narrator": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "general_explanation": {
+      "present_unverified": 1,
+      "needs_review": 2999
+    },
+    "vocabulary": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "benefits_with_evidence": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "lessons": {
+      "present_unverified": 1,
+      "missing": 2999
+    },
+    "scholarly_commentary": {
+      "missing": 3000
+    },
+    "documentation_and_takhrij": {
+      "present_unverified": 1,
+      "missing": 2999
+    }
+  },
+  "approvedForPublication": 0,
+  "researchActuallyCompleted": false,
+  "databaseModified": false,
+  "apkBuilt": false
+}
