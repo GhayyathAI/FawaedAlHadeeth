@@ -1,0 +1,3279 @@
+{
+  "project": "FAWAED AL HADEETH",
+  "batch": 1,
+  "range": {
+    "startId": 1,
+    "endId": 200
+  },
+  "total": 200,
+  "classification": {
+    "missing": "الحقل غير موجود أو فارغ.",
+    "needs_review": "المحتوى يتضمن عبارة تدل على أنه أولي أو غير مكتمل.",
+    "present_unverified": "المحتوى موجود، لكن وجوده وحده لا يثبت صحته علميًا.",
+    "verified": "لا يمنح هذا المدقق هذه الحالة آليًا."
+  },
+  "elementCounts": {
+    "book_and_reference": {
+      "missing": 0,
+      "needs_review": 199,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "original_text": {
+      "missing": 0,
+      "needs_review": 0,
+      "present_unverified": 200,
+      "verified": 0
+    },
+    "narrator": {
+      "missing": 0,
+      "needs_review": 199,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "explanation": {
+      "missing": 0,
+      "needs_review": 199,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "vocabulary": {
+      "missing": 199,
+      "needs_review": 0,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "benefits_with_evidence": {
+      "missing": 199,
+      "needs_review": 0,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "lessons": {
+      "missing": 199,
+      "needs_review": 0,
+      "present_unverified": 1,
+      "verified": 0
+    },
+    "scholarly_commentary": {
+      "missing": 200,
+      "needs_review": 0,
+      "present_unverified": 0,
+      "verified": 0
+    },
+    "documentation_and_references": {
+      "missing": 199,
+      "needs_review": 0,
+      "present_unverified": 1,
+      "verified": 0
+    }
+  },
+  "recordCounts": {
+    "contains_missing_elements": 200
+  },
+  "approvedForPublication": 0,
+  "databaseModified": false,
+  "apkBuilt": false,
+  "hadiths": [
+    {
+      "id": 1,
+      "elementStatus": {
+        "book_and_reference": "present_unverified",
+        "original_text": "present_unverified",
+        "narrator": "present_unverified",
+        "explanation": "present_unverified",
+        "vocabulary": "present_unverified",
+        "benefits_with_evidence": "present_unverified",
+        "lessons": "present_unverified",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "present_unverified"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 2,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 3,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 4,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 5,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 6,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 7,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 8,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 9,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 10,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 11,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 12,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 13,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 14,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 15,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 16,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 17,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 18,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 19,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 20,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 21,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 22,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 23,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 24,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 25,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 26,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 27,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 28,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 29,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 30,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 31,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 32,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 33,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 34,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 35,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 36,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 37,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 38,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 39,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 40,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 41,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 42,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 43,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 44,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 45,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 46,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 47,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 48,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 49,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 50,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 51,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 52,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 53,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 54,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 55,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 56,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 57,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 58,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 59,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 60,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 61,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 62,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 63,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 64,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 65,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 66,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 67,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 68,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 69,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 70,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 71,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 72,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 73,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 74,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 75,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 76,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 77,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 78,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 79,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 80,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 81,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 82,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 83,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 84,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 85,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 86,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 87,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 88,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 89,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 90,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 91,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 92,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 93,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 94,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 95,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 96,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 97,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 98,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 99,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 100,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 101,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 102,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 103,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 104,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 105,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 106,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 107,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 108,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 109,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 110,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 111,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 112,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 113,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 114,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 115,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 116,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 117,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 118,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 119,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 120,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 121,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 122,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 123,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 124,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 125,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 126,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 127,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 128,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 129,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 130,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 131,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 132,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 133,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 134,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 135,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 136,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 137,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 138,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 139,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 140,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 141,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 142,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 143,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 144,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 145,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 146,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 147,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 148,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 149,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 150,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 151,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 152,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 153,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 154,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 155,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 156,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 157,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 158,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 159,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 160,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 161,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 162,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 163,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 164,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 165,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 166,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 167,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 168,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 169,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 170,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 171,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 172,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 173,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 174,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 175,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 176,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 177,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 178,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 179,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 180,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 181,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 182,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 183,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 184,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 185,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 186,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 187,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 188,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 189,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 190,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 191,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 192,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 193,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 194,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 195,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 196,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 197,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 198,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 199,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    },
+    {
+      "id": 200,
+      "elementStatus": {
+        "book_and_reference": "needs_review",
+        "original_text": "present_unverified",
+        "narrator": "needs_review",
+        "explanation": "needs_review",
+        "vocabulary": "missing",
+        "benefits_with_evidence": "missing",
+        "lessons": "missing",
+        "scholarly_commentary": "missing",
+        "documentation_and_references": "missing"
+      },
+      "recordStatus": "contains_missing_elements",
+      "approvedForPublication": false
+    }
+  ]
+}
